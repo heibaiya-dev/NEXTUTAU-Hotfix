@@ -1,0 +1,15 @@
+{
+  "id": "Hotfix-00003",
+  "title": "紧凑标题栏预览",
+  "kind": "beta",
+  "from": "any",
+  "rid": "any",
+  "action": "compact-title",
+  "minVersion": "26.0.0",
+  "requires": ["Hotfix-00002"],
+  "rollout": {
+    "systems": ["windows", "macos"],
+    "languages": ["zh", "en-US"],
+    "percent": 0
+  }
+}

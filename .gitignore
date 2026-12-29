@@ -1,0 +1,12 @@
+# Signing keys and local build inputs do not belong in the distribution repository.
+*.pem
+*.key
+*.pfx
+*.p12
+*.jwk
+*.secret
+.env*
+/staging/
+*.tmp
+.DS_Store
+Thumbs.db

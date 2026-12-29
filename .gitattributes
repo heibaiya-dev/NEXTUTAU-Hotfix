@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.zip binary
+*.bin binary
+*.nuhtfx binary
+manifest.json binary
+*.sig binary

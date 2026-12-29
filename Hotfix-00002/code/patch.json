@@ -1,0 +1,11 @@
+{
+  "id": "Hotfix-00002",
+  "title": "搜索最近打开的工程",
+  "kind": "feature",
+  "from": "any",
+  "rid": "any",
+  "action": "recent-search",
+  "rollout": {
+    "percent": 0
+  }
+}

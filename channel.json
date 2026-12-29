@@ -1,0 +1,9 @@
+{
+  "revision": 1,
+  "lifetimeDays": 30,
+  "patches": [
+    "Hotfix-00001",
+    "Hotfix-00002",
+    "Hotfix-00003"
+  ]
+}

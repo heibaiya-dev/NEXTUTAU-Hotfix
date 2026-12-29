@@ -1,0 +1,11 @@
+{
+  "id": "Hotfix-00001",
+  "title": "修复自动保存备份",
+  "kind": "fix",
+  "from": "any",
+  "rid": "any",
+  "action": "backup-autosave",
+  "rollout": {
+    "percent": 0
+  }
+}
