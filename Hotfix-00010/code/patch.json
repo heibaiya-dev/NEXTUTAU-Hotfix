@@ -1,0 +1,19 @@
+{
+  "id": "Hotfix-00010",
+  "title": "Android 构建 66 · 设备标识水印、使用限制与数据导出",
+  "kind": "feature",
+  "from": "any",
+  "minVersion": "26.1.0-canary.5.aurora.5.ltsc.2",
+  "rollout": { "systems": ["android"], "percent": 100 },
+  "action": "android-package",
+  "rid": "android-arm64",
+  "androidPackage": {
+    "versionCode": 66,
+    "versionName": "26.1-Aurora-CanaryV5.5-LTSC",
+    "full": {
+      "fileName": "NextUTAU-Mobile-26.1-Aurora-CanaryV5.5-LTSC-66-android-arm64.apk",
+      "size": 107309526,
+      "sha256": "9c12b402799f0e00f1056baa4f0798cfe54293c5e1084b2bd79e65e0bb40c65f"
+    }
+  }
+}
