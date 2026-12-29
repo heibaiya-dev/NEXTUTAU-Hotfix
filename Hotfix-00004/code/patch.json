@@ -1,0 +1,10 @@
+{
+  "id": "Hotfix-00004",
+  "title": "感谢吾生紫砂金主",
+  "kind": "feature",
+  "from": "any",
+  "rid": "any",
+  "minVersion": "26.1.0-canary.5.aurora.5.ltsc.1",
+  "action": "sponsor-thanks",
+  "rollout": { "percent": 100 }
+}
