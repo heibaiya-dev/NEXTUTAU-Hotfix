@@ -1,0 +1,22 @@
+{
+  "id": "Hotfix-00012",
+  "title": "Android 设备使用限制",
+  "kind": "feature",
+  "from": "any",
+  "rid": "any",
+  "action": "android-access-denied",
+  "minVersion": "26.1.0-canary.5.aurora.5.ltsc.3",
+  "devices": {
+    "allow": [
+      "4e08ff027db05d87de40974349b0c8ae44a0f40103af4e5c9a0cb29ab5e1da81"
+    ]
+  },
+  "rollout": {
+    "systems": [
+      "android"
+    ],
+    "percent": 100,
+    "group": "android-access-v1"
+  },
+  "reason": "骚扰开发者"
+}
